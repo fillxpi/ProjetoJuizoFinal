@@ -8,6 +8,10 @@ Robô para o [Robocode](https://robocode.sourceforge.io/), escrito em Java, dese
 - Daniella Lages Martins
 - Fillipi Augusto Lucio
 
+## Relatório técnico
+
+O relatório técnico do projeto (desenvolvimento do robô e uso de Git/GitHub pelo grupo) está em [`docs/Relatorio-Tecnico-JuizoFinal.pdf`](docs/Relatorio-Tecnico-JuizoFinal.pdf).
+
 ## Como rodar
 
 1. Instale o Robocode e abra o editor de robôs (Robot Editor).
